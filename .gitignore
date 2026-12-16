@@ -1,0 +1,32 @@
+# Environment and secrets
+.env
+backend/.env
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+backend/.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime data (databases, uploads, artifacts, reports)
+backend/data/*
+!backend/data/.gitkeep
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Local tool state
+.freebuff/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

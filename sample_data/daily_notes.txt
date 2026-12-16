@@ -1,0 +1,6 @@
+date|region|units_sold|revenue|notes
+2025-06-01|North|12|8420.00|promotion started
+2025-06-01|South|8|5310.00|
+2025-06-02|North|10|6980.00|
+2025-06-02|East|7|4215.00|rainy day
+2025-06-03|West|11|7605.00|new store opened

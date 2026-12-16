@@ -1,0 +1,14 @@
+order_id,order_date,customer_name,product,category,region,quantity,unit_price,amount,notes
+M001,2024-01-05,Acme Corp,Laptop Pro 14,Electronics,North,2,"$1,299.00","$2,598.00",paid
+M002,2024-01-12,Beta LLC,Office Chair,Furniture,South,3,329.00,987.00,paid
+M003,2024-02-03,Acme Corp,Wireless Earbuds,Electronics,North,5,$149.00,$745.00,
+M004,2024-02-14,Gamma Inc,Standing Desk,Furniture,East,N/A,599.00,"1,198.00",qty to confirm
+M005,2024/13/45,Delta Co,Coffee Maker,Appliances,West,1,$189.00,$189.00,bad date
+M006,2024-03-02,Beta LLC,Blender X2,Appliances,South,4,$99.00,not available,bad amount
+M007,2024-03-15,Acme Corp,Laptop Pro 14,Electronics,North,1,"1.299,00","1.299,00",european format
+M008,2024-04-01,Echo Ltd,Office Chair,Furniture,East,2,$329.00,($100.00),refund adjustment
+M009,2024-04-18,Foxtrot GmbH,Standing Desk,Furniture,West,-1,599.00,599.00,return
+M010,2024-05-06,Acme Corp,Wireless Earbuds,Electronics,North,2,$149.00,$298.00,
+M011,2024-05-20,Gamma Inc,Coffee Maker,Appliances,East,,189.00,189.00,
+M012,2024-06-11,Beta LLC,Blender X2,Appliances,South,1,$99.00,$99.00,
+M002,2024-01-12,Beta LLC,Office Chair,Furniture,South,3,329.00,987.00,paid

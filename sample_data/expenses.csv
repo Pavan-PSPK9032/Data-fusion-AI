@@ -1,0 +1,73 @@
+month,expense_category,expense_amount,vendor,payment_method
+2024-01-01,Rent,2413.89,City Properties,Card
+2024-01-01,Salaries,5334.50,Payroll Inc,Card
+2024-01-01,Marketing,1804.65,AdSpend Co,Card
+2024-01-01,Logistics,890.93,SwiftShip,Bank Transfer
+2024-02-01,Rent,2431.94,City Properties,Card
+2024-02-01,Salaries,5198.18,Payroll Inc,Card
+2024-02-01,Marketing,2001.32,AdSpend Co,Card
+2024-02-01,Logistics,1028.80,SwiftShip,Bank Transfer
+2024-03-01,Rent,2530.48,City Properties,Card
+2024-03-01,Salaries,5369.30,Payroll Inc,Card
+2024-03-01,Marketing,1614.16,AdSpend Co,Bank Transfer
+2024-03-01,Logistics,881.39,SwiftShip,Bank Transfer
+2024-04-01,Rent,2527.75,City Properties,Bank Transfer
+2024-04-01,Salaries,5516.89,Payroll Inc,Bank Transfer
+2024-04-01,Marketing,1553.96,AdSpend Co,Bank Transfer
+2024-04-01,Logistics,1076.02,SwiftShip,Bank Transfer
+2024-05-01,Rent,2627.80,City Properties,Bank Transfer
+2024-05-01,Salaries,5543.26,Payroll Inc,Card
+2024-05-01,Marketing,1687.53,AdSpend Co,Card
+2024-05-01,Logistics,1086.64,SwiftShip,Card
+2024-06-01,Rent,2618.95,City Properties,Bank Transfer
+2024-06-01,Salaries,5638.90,Payroll Inc,Card
+2024-06-01,Marketing,1462.85,AdSpend Co,Bank Transfer
+2024-06-01,Logistics,1023.78,SwiftShip,Card
+2024-07-01,Rent,2687.94,City Properties,Bank Transfer
+2024-07-01,Salaries,5726.15,Payroll Inc,Bank Transfer
+2024-07-01,Marketing,2202.49,AdSpend Co,Bank Transfer
+2024-07-01,Logistics,988.70,SwiftShip,Bank Transfer
+2024-08-01,Rent,2705.84,City Properties,Bank Transfer
+2024-08-01,Salaries,5798.33,Payroll Inc,Card
+2024-08-01,Marketing,1737.30,AdSpend Co,Card
+2024-08-01,Logistics,1249.31,SwiftShip,Card
+2024-09-01,Rent,2808.53,City Properties,Bank Transfer
+2024-09-01,Salaries,5880.62,Payroll Inc,Card
+2024-09-01,Marketing,1238.84,AdSpend Co,Card
+2024-09-01,Logistics,793.47,SwiftShip,Bank Transfer
+2024-10-01,Rent,2820.03,City Properties,Bank Transfer
+2024-10-01,Salaries,6203.66,Payroll Inc,Card
+2024-10-01,Marketing,1187.80,AdSpend Co,Bank Transfer
+2024-10-01,Logistics,808.55,SwiftShip,Bank Transfer
+2024-11-01,Rent,2883.43,City Properties,Bank Transfer
+2024-11-01,Salaries,6031.41,Payroll Inc,Bank Transfer
+2024-11-01,Marketing,2167.40,AdSpend Co,Card
+2024-11-01,Logistics,872.50,SwiftShip,Card
+2024-12-01,Rent,2930.38,City Properties,Card
+2024-12-01,Salaries,6208.70,Payroll Inc,Bank Transfer
+2024-12-01,Marketing,2214.56,AdSpend Co,Bank Transfer
+2024-12-01,Logistics,1256.32,SwiftShip,Card
+2025-01-01,Rent,2963.41,City Properties,Bank Transfer
+2025-01-01,Salaries,6429.70,Payroll Inc,Card
+2025-01-01,Marketing,2467.89,AdSpend Co,Card
+2025-01-01,Logistics,1006.87,SwiftShip,Card
+2025-02-01,Rent,3039.50,City Properties,Card
+2025-02-01,Salaries,6367.61,Payroll Inc,Bank Transfer
+2025-02-01,Marketing,1735.23,AdSpend Co,Bank Transfer
+2025-02-01,Logistics,887.91,SwiftShip,Card
+2025-03-01,Rent,3092.77,City Properties,Card
+2025-03-01,Salaries,6655.93,Payroll Inc,Bank Transfer
+2025-03-01,Marketing,2105.48,AdSpend Co,Bank Transfer
+2025-03-01,Logistics,1189.09,SwiftShip,Card
+2025-04-01,Rent,3161.06,City Properties,Card
+2025-04-01,Salaries,6633.53,Payroll Inc,Bank Transfer
+2025-04-01,Marketing,1652.42,AdSpend Co,Card
+2025-04-01,Logistics,1275.49,SwiftShip,Bank Transfer
+2025-05-01,Rent,3210.17,City Properties,Card
+2025-05-01,Salaries,6711.63,Payroll Inc,Bank Transfer
+2025-05-01,Marketing,1340.67,AdSpend Co,Card
+2025-05-01,Logistics,1238.55,SwiftShip,Bank Transfer
+2025-06-01,Rent,3261.98,City Properties,Bank Transfer
+2025-06-01,Salaries,6805.17,Payroll Inc,Card
+2025-06-01,Marketing,2099.37,AdSpend Co,Bank Transfer
+2025-06-01,Logistics,1310.38,SwiftShip,Bank Transfer

@@ -1,0 +1,9 @@
+# PostgreSQL driver (set DATABASE_URL=postgresql+psycopg://...)
+psycopg[binary]>=3.2
+# S3-compatible object storage (set STORAGE_BACKEND=s3)
+boto3>=1.34
+# Distributed processing / queues for multi-node deployments
+redis>=5.0
+celery>=5.4
+pyspark>=3.5
+pymongo>=4.8

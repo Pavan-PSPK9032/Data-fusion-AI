@@ -1,0 +1,148 @@
+{
+  "customers": [
+    {
+      "customer_id": "C001",
+      "customer_name": "Customer 01",
+      "segment": "SMB",
+      "email": "customer01@example.com",
+      "signup_date": "2023-02-01",
+      "loyalty_tier": "Silver",
+      "address": {
+        "city": "Austin",
+        "country": "USA"
+      }
+    },
+    {
+      "customer_id": "C002",
+      "customer_name": "Customer 02",
+      "segment": "Consumer",
+      "email": "customer02@example.com",
+      "signup_date": "2023-02-28",
+      "loyalty_tier": "Bronze",
+      "address": {
+        "city": "Berlin",
+        "country": "Germany"
+      }
+    },
+    {
+      "customer_id": "C003",
+      "customer_name": "Customer 03",
+      "segment": "Enterprise",
+      "email": "customer03@example.com",
+      "signup_date": "2023-03-27",
+      "loyalty_tier": "Gold",
+      "address": {
+        "city": "Mumbai",
+        "country": "India"
+      }
+    },
+    {
+      "customer_id": "C004",
+      "customer_name": "Customer 04",
+      "segment": "SMB",
+      "email": "customer04@example.com",
+      "signup_date": "2023-04-23",
+      "loyalty_tier": "Silver",
+      "address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "customer_id": "C005",
+      "customer_name": "Customer 05",
+      "segment": "Consumer",
+      "email": "customer05@example.com",
+      "signup_date": "2023-05-20",
+      "loyalty_tier": "Silver",
+      "address": {
+        "city": "London",
+        "country": "UK"
+      }
+    },
+    {
+      "customer_id": "C006",
+      "customer_name": "Customer 06",
+      "segment": "Enterprise",
+      "email": "customer06@example.com",
+      "signup_date": "2023-06-16",
+      "loyalty_tier": "Gold",
+      "address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "customer_id": "C007",
+      "customer_name": "Customer 07",
+      "segment": "SMB",
+      "email": "customer07@example.com",
+      "signup_date": "2023-07-13",
+      "loyalty_tier": "Bronze",
+      "address": {
+        "city": "Austin",
+        "country": "USA"
+      }
+    },
+    {
+      "customer_id": "C008",
+      "customer_name": "Customer 08",
+      "segment": "Consumer",
+      "email": "customer08@example.com",
+      "signup_date": "2023-08-09",
+      "loyalty_tier": "Bronze",
+      "address": {
+        "city": "Berlin",
+        "country": "Germany"
+      }
+    },
+    {
+      "customer_id": "C009",
+      "customer_name": "Customer 09",
+      "segment": "Enterprise",
+      "email": "customer09@example.com",
+      "signup_date": "2023-09-05",
+      "loyalty_tier": "Gold",
+      "address": {
+        "city": "Mumbai",
+        "country": "India"
+      }
+    },
+    {
+      "customer_id": "C010",
+      "customer_name": "Customer 10",
+      "segment": "SMB",
+      "email": "customer10@example.com",
+      "signup_date": "2023-10-02",
+      "loyalty_tier": "Gold",
+      "address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "customer_id": "C011",
+      "customer_name": "Customer 11",
+      "segment": "Consumer",
+      "email": "customer11@example.com",
+      "signup_date": "2023-10-29",
+      "loyalty_tier": "Silver",
+      "address": {
+        "city": "London",
+        "country": "UK"
+      }
+    },
+    {
+      "customer_id": "C012",
+      "customer_name": "Customer 12",
+      "segment": "Enterprise",
+      "email": "customer12@example.com",
+      "signup_date": "2023-11-25",
+      "loyalty_tier": "Silver",
+      "address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    }
+  ]
+}

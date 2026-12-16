@@ -1,0 +1,4 @@
+-- Sample SQL dump for DataFusion AI
+CREATE TABLE invoices (invoice_id INT, customer_id VARCHAR(10), invoice_date DATE, total DECIMAL(10,2), status VARCHAR(20));
+INSERT INTO invoices (invoice_id, customer_id, invoice_date, total, status) VALUES (1001, 'C001', '2025-01-15', 2598.00, 'paid'), (1002, 'C002', '2025-01-18', 987.00, 'paid'), (1003, 'C003', '2025-02-02', 745.00, 'pending'), (1004, 'C001', '2025-02-11', 1198.00, 'paid');
+INSERT INTO invoices (invoice_id, customer_id, invoice_date, total, status) VALUES (1005, 'C004', '2025-03-05', 189.00, 'paid'), (1006, 'C005', '2025-03-22', NULL, 'cancelled'), (1007, 'C002', '2025-04-01', 599.00, 'paid');

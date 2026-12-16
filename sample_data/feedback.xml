@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feedback>
+  <entry><id>FB001</id><customer_id>C002</customer_id><product>Wireless Earbuds</product><rating>5</rating><channel>Email</channel><comment>Setup was confusing but support helped.</comment></entry>
+  <entry><id>FB002</id><customer_id>C003</customer_id><product>Office Chair</product><rating>4</rating><channel>Web</channel><comment>Excellent value for the price.</comment></entry>
+  <entry><id>FB003</id><customer_id>C004</customer_id><product>Standing Desk</product><rating>3</rating><channel>Email</channel><comment>The item arrived scratched.</comment></entry>
+  <entry><id>FB004</id><customer_id>C005</customer_id><product>Coffee Maker</product><rating>2</rating><channel>Web</channel><comment>Would buy again.</comment></entry>
+  <entry><id>FB005</id><customer_id>C006</customer_id><product>Blender X2</product><rating>5</rating><channel>Email</channel><comment>Delivery was late by three days.</comment></entry>
+  <entry><id>FB006</id><customer_id>C007</customer_id><product>Laptop Pro 14</product><rating>4</rating><channel>Web</channel><comment>Fast delivery and good packaging.</comment></entry>
+  <entry><id>FB007</id><customer_id>C008</customer_id><product>Wireless Earbuds</product><rating>1</rating><channel>Email</channel><comment>Setup was confusing but support helped.</comment></entry>
+  <entry><id>FB008</id><customer_id>C009</customer_id><product>Office Chair</product><rating>5</rating><channel>Web</channel><comment>Excellent value for the price.</comment></entry>
+  <entry><id>FB009</id><customer_id>C010</customer_id><product>Standing Desk</product><rating>4</rating><channel>Email</channel><comment>The item arrived scratched.</comment></entry>
+  <entry><id>FB010</id><customer_id>C011</customer_id><product>Coffee Maker</product><rating>3</rating><channel>Web</channel><comment>Would buy again.</comment></entry>
+  <entry><id>FB011</id><customer_id>C012</customer_id><product>Blender X2</product><rating>5</rating><channel>Email</channel><comment>Delivery was late by three days.</comment></entry>
+  <entry><id>FB012</id><customer_id>C001</customer_id><product>Laptop Pro 14</product><rating>2</rating><channel>Web</channel><comment>Fast delivery and good packaging.</comment></entry>
+</feedback>

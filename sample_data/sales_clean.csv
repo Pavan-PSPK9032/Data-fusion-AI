@@ -1,0 +1,327 @@
+order_id,order_date,customer_id,product,category,region,quantity,unit_price,revenue,cost,sales_channel
+ORD-10010,2024-01-03,C009,Coffee Maker,Appliances,South,6,183.21,1011.32,661.36,Retail
+ORD-10016,2024-01-03,C003,Laptop Pro 14,Electronics,North,6,1246.00,6877.92,4738.04,Partner
+ORD-10017,2024-01-03,C010,Standing Desk,Furniture,West,4,601.09,2212.01,1626.65,Online
+ORD-10014,2024-01-05,C004,Office Chair,Furniture,South,6,331.42,1829.44,1137.98,Partner
+ORD-10009,2024-01-06,C004,Office Chair,Furniture,East,6,319.80,1765.30,1288.43,Partner
+ORD-10005,2024-01-07,C002,Office Chair,Furniture,North,4,313.08,1152.13,824.46,Partner
+ORD-10004,2024-01-08,C001,Standing Desk,Furniture,East,2,613.24,1128.36,715.88,Online
+ORD-10006,2024-01-09,C009,Laptop Pro 14,Electronics,West,1,1372.75,1262.93,808.99,Partner
+ORD-10007,2024-01-10,C010,Blender X2,Appliances,East,2,101.43,186.63,109.61,Online
+ORD-10015,2024-01-14,C006,Coffee Maker,Appliances,West,2,200.28,368.52,221.90,Retail
+ORD-10003,2024-01-17,C009,Coffee Maker,Appliances,North,2,193.90,356.78,246.97,Retail
+ORD-10001,2024-01-21,C012,Laptop Pro 14,Electronics,North,3,1259.23,3475.47,2093.37,Online
+ORD-10011,2024-01-21,C011,Blender X2,Appliances,South,3,103.07,284.47,200.31,Online
+ORD-10002,2024-01-22,C010,Blender X2,Appliances,North,4,93.44,343.86,204.59,Online
+ORD-10018,2024-01-22,C011,Blender X2,Appliances,North,5,101.98,469.11,329.77,Retail
+ORD-10013,2024-01-23,C011,Office Chair,Furniture,South,4,324.88,1195.56,868.37,Retail
+ORD-10008,2024-01-25,C004,Office Chair,Furniture,North,1,324.27,298.33,194.67,Retail
+ORD-10012,2024-01-27,C007,Laptop Pro 14,Electronics,East,3,1231.38,3398.61,2467.74,Partner
+ORD-10022,2024-02-01,C008,Coffee Maker,Appliances,East,1,180.20,164.13,104.73,Retail
+ORD-10019,2024-02-04,C003,Office Chair,Furniture,West,4,309.39,1127.17,783.99,Partner
+ORD-10034,2024-02-04,C002,Laptop Pro 14,Electronics,North,2,1246.98,2271.50,1493.97,Online
+ORD-10033,2024-02-06,C004,Office Chair,Furniture,West,1,326.75,297.60,213.62,Partner
+ORD-10029,2024-02-07,C012,Coffee Maker,Appliances,South,5,190.73,868.58,537.55,Retail
+ORD-10023,2024-02-08,C010,Laptop Pro 14,Electronics,South,1,1234.41,1124.30,739.52,Online
+ORD-10028,2024-02-08,C006,Laptop Pro 14,Electronics,North,1,1301.21,1185.14,740.19,Retail
+ORD-10020,2024-02-09,C009,Coffee Maker,Appliances,South,1,197.40,179.79,112.86,Partner
+ORD-10026,2024-02-10,C008,Standing Desk,Furniture,East,5,595.51,2711.95,1680.50,Online
+ORD-10036,2024-02-10,C003,Standing Desk,Furniture,West,2,584.39,1064.52,782.42,Partner
+ORD-10027,2024-02-11,C010,Laptop Pro 14,Electronics,South,2,1222.18,2226.32,1543.41,Online
+ORD-10035,2024-02-13,C007,Laptop Pro 14,Electronics,South,1,1374.65,1252.03,779.30,Retail
+ORD-10031,2024-02-15,C011,Blender X2,Appliances,North,6,104.75,572.44,341.03,Retail
+ORD-10021,2024-02-17,C003,Coffee Maker,Appliances,South,3,194.95,532.68,354.93,Partner
+ORD-10025,2024-02-17,C004,Coffee Maker,Appliances,West,5,194.79,887.07,612.41,Partner
+ORD-10032,2024-02-24,C004,Office Chair,Furniture,North,2,316.77,577.03,376.10,Retail
+ORD-10024,2024-02-25,C003,Coffee Maker,Appliances,South,6,188.44,1029.79,687.87,Retail
+ORD-10030,2024-02-26,C002,Standing Desk,Furniture,South,1,610.43,555.98,353.99,Retail
+ORD-10047,2024-03-02,C005,Laptop Pro 14,Electronics,West,1,1221.61,1250.93,879.88,Partner
+ORD-10040,2024-03-03,C005,Standing Desk,Furniture,East,2,611.20,1251.74,788.93,Retail
+ORD-10043,2024-03-03,C005,Wireless Earbuds,Electronics,East,2,147.89,302.88,202.00,Retail
+ORD-10045,2024-03-09,C012,Laptop Pro 14,Electronics,North,5,1245.29,6375.88,3985.44,Online
+ORD-10048,2024-03-09,C009,Wireless Earbuds,Electronics,West,6,147.71,907.53,527.77,Online
+ORD-10050,2024-03-10,C006,Office Chair,Furniture,North,2,336.19,688.52,472.81,Retail
+ORD-10041,2024-03-13,C008,Wireless Earbuds,Electronics,East,3,156.67,481.29,351.21,Online
+ORD-10042,2024-03-15,C002,Coffee Maker,Appliances,North,5,182.49,934.35,581.57,Retail
+ORD-10054,2024-03-16,C008,Wireless Earbuds,Electronics,South,3,145.52,447.04,316.17,Online
+ORD-10038,2024-03-17,C009,Wireless Earbuds,Electronics,North,1,155.28,159.01,93.97,Online
+ORD-10044,2024-03-20,C011,Blender X2,Appliances,North,5,96.62,494.69,339.43,Online
+ORD-10039,2024-03-22,C002,Wireless Earbuds,Electronics,West,5,144.46,739.64,499.35,Partner
+ORD-10046,2024-03-23,C011,Office Chair,Furniture,South,6,342.93,2106.96,1392.42,Retail
+ORD-10049,2024-03-23,C006,Wireless Earbuds,Electronics,North,5,149.94,767.69,498.05,Online
+ORD-10037,2024-03-24,C012,Coffee Maker,Appliances,North,3,178.96,549.77,370.25,Partner
+ORD-10051,2024-03-25,C010,Coffee Maker,Appliances,West,6,181.17,1113.11,811.21,Online
+ORD-10052,2024-03-26,C001,Wireless Earbuds,Electronics,West,2,153.23,313.82,198.70,Retail
+ORD-10053,2024-03-26,C005,Blender X2,Appliances,South,2,102.41,209.74,125.28,Online
+ORD-10059,2024-04-01,C006,Coffee Maker,Appliances,South,4,179.25,720.53,494.48,Retail
+ORD-10070,2024-04-04,C008,Standing Desk,Furniture,South,6,601.24,3625.19,2426.80,Retail
+ORD-10057,2024-04-06,C001,Coffee Maker,Appliances,East,1,191.19,192.13,122.06,Retail
+ORD-10065,2024-04-06,C005,Blender X2,Appliances,North,5,100.95,507.23,344.45,Online
+ORD-10055,2024-04-08,C007,Laptop Pro 14,Electronics,South,3,1264.49,3812.13,2253.38,Retail
+ORD-10063,2024-04-10,C007,Office Chair,Furniture,South,5,333.21,1674.25,1057.39,Retail
+ORD-10056,2024-04-12,C011,Blender X2,Appliances,West,5,96.99,487.34,284.81,Retail
+ORD-10061,2024-04-13,C009,Blender X2,Appliances,East,2,95.34,191.62,131.53,Retail
+ORD-10058,2024-04-14,C007,Coffee Maker,Appliances,North,5,181.97,914.33,536.80,Retail
+ORD-10064,2024-04-15,C009,Blender X2,Appliances,South,4,102.49,411.98,302.22,Partner
+ORD-10072,2024-04-15,C011,Office Chair,Furniture,South,3,339.49,1023.48,678.98,Partner
+ORD-10068,2024-04-16,C003,Standing Desk,Furniture,South,6,612.49,3693.02,2669.41,Online
+ORD-10060,2024-04-20,C012,Office Chair,Furniture,North,3,329.28,992.70,681.69,Retail
+ORD-10067,2024-04-20,C007,Laptop Pro 14,Electronics,West,6,1310.80,7903.49,5492.41,Retail
+ORD-10062,2024-04-22,C010,Blender X2,Appliances,South,5,96.64,485.58,324.21,Online
+ORD-10069,2024-04-25,C003,Standing Desk,Furniture,South,6,600.29,3619.46,2128.37,Online
+ORD-10071,2024-04-25,C009,Standing Desk,Furniture,West,4,627.55,2522.55,1763.22,Retail
+ORD-10066,2024-04-27,C004,Wireless Earbuds,Electronics,East,2,142.69,286.78,168.45,Retail
+ORD-10081,2024-05-02,C006,Office Chair,Furniture,West,2,327.21,699.55,443.51,Retail
+ORD-10075,2024-05-03,C006,Standing Desk,Furniture,West,5,596.55,3188.44,1881.06,Retail
+ORD-10089,2024-05-03,C001,Coffee Maker,Appliances,East,4,196.31,839.39,501.02,Retail
+ORD-10086,2024-05-04,C002,Wireless Earbuds,Electronics,East,5,140.52,751.05,473.10,Partner
+ORD-10073,2024-05-08,C002,Office Chair,Furniture,West,6,320.54,2055.87,1281.78,Retail
+ORD-10083,2024-05-08,C011,Blender X2,Appliances,North,1,102.02,109.06,79.83,Online
+ORD-10082,2024-05-09,C002,Standing Desk,Furniture,East,4,564.45,2413.50,1608.13,Retail
+ORD-10076,2024-05-13,C010,Coffee Maker,Appliances,North,4,188.48,805.91,588.99,Retail
+ORD-10087,2024-05-13,C002,Standing Desk,Furniture,South,5,612.70,3274.76,2228.01,Online
+ORD-10085,2024-05-15,C006,Blender X2,Appliances,East,2,100.26,214.35,157.38,Partner
+ORD-10078,2024-05-16,C007,Wireless Earbuds,Electronics,East,4,140.58,601.10,380.97,Partner
+ORD-10074,2024-05-18,C003,Laptop Pro 14,Electronics,South,2,1280.77,2738.18,1655.09,Online
+ORD-10080,2024-05-19,C002,Coffee Maker,Appliances,North,6,187.38,1201.81,863.74,Online
+ORD-10090,2024-05-21,C007,Standing Desk,Furniture,South,2,615.81,1316.55,966.97,Retail
+ORD-10088,2024-05-23,C010,Office Chair,Furniture,North,1,322.97,345.24,223.90,Retail
+ORD-10077,2024-05-25,C009,Standing Desk,Furniture,West,6,615.87,3950.04,2796.55,Online
+ORD-10079,2024-05-26,C008,Standing Desk,Furniture,South,2,633.55,1354.48,901.35,Retail
+ORD-10084,2024-05-27,C004,Laptop Pro 14,Electronics,South,2,1294.88,2768.35,1656.31,Online
+ORD-10101,2024-06-01,C005,Blender X2,Appliances,South,1,104.63,110.91,74.15,Partner
+ORD-10107,2024-06-02,C004,Coffee Maker,Appliances,North,6,182.45,1160.38,795.64,Online
+ORD-10104,2024-06-03,C003,Coffee Maker,Appliances,North,2,196.06,415.65,304.20,Online
+ORD-10102,2024-06-05,C002,Blender X2,Appliances,West,1,99.88,105.87,69.36,Retail
+ORD-10092,2024-06-08,C008,Laptop Pro 14,Electronics,East,2,1338.04,2836.64,1903.88,Partner
+ORD-10105,2024-06-08,C010,Laptop Pro 14,Electronics,West,5,1344.32,7124.90,4389.72,Partner
+ORD-10108,2024-06-08,C003,Wireless Earbuds,Electronics,North,1,147.36,156.20,107.82,Retail
+ORD-10094,2024-06-11,C009,Office Chair,Furniture,East,1,329.66,349.44,213.36,Online
+ORD-10098,2024-06-11,C005,Office Chair,Furniture,West,3,319.19,1015.02,608.31,Online
+ORD-10099,2024-06-11,C004,Laptop Pro 14,Electronics,South,2,1336.19,2832.72,1768.30,Partner
+ORD-10103,2024-06-11,C005,Wireless Earbuds,Electronics,North,4,142.10,602.50,355.75,Retail
+ORD-10093,2024-06-13,C008,Office Chair,Furniture,North,3,316.44,1006.28,617.79,Retail
+ORD-10106,2024-06-13,C005,Standing Desk,Furniture,West,5,634.22,3361.37,2113.83,Partner
+ORD-10096,2024-06-15,C005,Laptop Pro 14,Electronics,North,2,1284.10,2722.29,1684.90,Partner
+ORD-10097,2024-06-19,C009,Office Chair,Furniture,West,5,322.83,1711.00,1265.22,Partner
+ORD-10091,2024-06-20,C008,Coffee Maker,Appliances,West,4,196.39,832.69,561.90,Retail
+ORD-10095,2024-06-24,C009,Standing Desk,Furniture,West,2,612.70,1298.92,887.61,Retail
+ORD-10100,2024-06-25,C002,Coffee Maker,Appliances,East,2,184.38,390.89,249.29,Retail
+ORD-10112,2024-07-02,C010,Wireless Earbuds,Electronics,East,6,154.80,945.89,688.03,Retail
+ORD-10119,2024-07-02,C006,Standing Desk,Furniture,North,3,586.30,1791.26,1316.99,Retail
+ORD-10117,2024-07-03,C007,Standing Desk,Furniture,East,3,586.14,1790.77,1068.62,Online
+ORD-10111,2024-07-04,C011,Coffee Maker,Appliances,South,2,198.26,403.82,287.63,Online
+ORD-10113,2024-07-04,C012,Standing Desk,Furniture,East,4,630.82,2569.71,1696.20,Retail
+ORD-10115,2024-07-08,C011,Blender X2,Appliances,North,3,99.91,305.25,214.32,Online
+ORD-10109,2024-07-10,C005,Laptop Pro 14,Electronics,South,6,1265.13,7730.45,5546.88,Online
+ORD-10123,2024-07-10,C009,Coffee Maker,Appliances,North,4,179.77,732.31,541.00,Online
+ORD-10118,2024-07-11,C005,Standing Desk,Furniture,West,6,631.00,3855.66,2738.18,Partner
+ORD-10114,2024-07-15,C007,Laptop Pro 14,Electronics,North,6,1271.30,7768.15,4816.71,Online
+ORD-10124,2024-07-15,C008,Laptop Pro 14,Electronics,South,6,1266.56,7739.19,5362.22,Retail
+ORD-10116,2024-07-16,C005,Coffee Maker,Appliances,West,2,200.27,407.91,265.04,Retail
+ORD-10120,2024-07-17,C007,Laptop Pro 14,Electronics,West,1,1250.30,1273.31,812.22,Retail
+ORD-10126,2024-07-17,C002,Blender X2,Appliances,South,3,102.24,312.36,223.87,Retail
+ORD-10121,2024-07-21,C004,Standing Desk,Furniture,North,3,602.54,1840.88,1340.95,Retail
+ORD-10110,2024-07-22,C011,Wireless Earbuds,Electronics,East,5,151.88,773.37,564.09,Retail
+ORD-10122,2024-07-23,C001,Standing Desk,Furniture,North,6,606.83,3707.97,2292.59,Online
+ORD-10125,2024-07-27,C004,Standing Desk,Furniture,West,4,602.68,2455.08,1574.62,Partner
+ORD-10144,2024-08-01,C005,Blender X2,Appliances,West,1,99.78,103.84,71.62,Partner
+ORD-10130,2024-08-02,C012,Office Chair,Furniture,West,4,324.50,1350.75,926.87,Partner
+ORD-10135,2024-08-02,C004,Coffee Maker,Appliances,North,6,193.18,1206.19,755.05,Online
+ORD-10133,2024-08-03,C006,Standing Desk,Furniture,East,5,612.85,3188.78,2181.04,Retail
+ORD-10143,2024-08-04,C010,Wireless Earbuds,Electronics,West,3,150.34,469.35,346.77,Retail
+ORD-10131,2024-08-05,C003,Standing Desk,Furniture,North,5,632.45,3290.76,2083.44,Online
+ORD-10139,2024-08-06,C010,Laptop Pro 14,Electronics,West,6,1258.60,7858.50,5705.68,Online
+ORD-10140,2024-08-08,C008,Standing Desk,Furniture,East,3,610.99,1907.46,1380.67,Retail
+ORD-10141,2024-08-10,C002,Blender X2,Appliances,South,4,104.29,434.11,320.38,Retail
+ORD-10129,2024-08-13,C004,Standing Desk,Furniture,East,6,580.23,3622.86,2323.25,Retail
+ORD-10138,2024-08-14,C009,Wireless Earbuds,Electronics,South,4,150.18,625.13,441.84,Online
+ORD-10132,2024-08-15,C001,Laptop Pro 14,Electronics,West,6,1243.53,7764.40,5585.32,Online
+ORD-10142,2024-08-21,C008,Standing Desk,Furniture,East,3,577.38,1802.53,1156.41,Retail
+ORD-10128,2024-08-22,C008,Standing Desk,Furniture,South,5,597.87,3110.84,1969.75,Partner
+ORD-10134,2024-08-22,C006,Coffee Maker,Appliances,West,6,193.96,1211.06,849.56,Partner
+ORD-10137,2024-08-23,C001,Office Chair,Furniture,North,3,340.69,1063.61,666.82,Retail
+ORD-10136,2024-08-24,C002,Laptop Pro 14,Electronics,West,6,1330.78,8309.18,4952.95,Online
+ORD-10127,2024-08-26,C001,Coffee Maker,Appliances,East,3,194.13,606.06,432.72,Partner
+ORD-10145,2024-09-02,C005,Coffee Maker,Appliances,West,2,191.43,432.20,275.04,Partner
+ORD-10160,2024-09-02,C004,Standing Desk,Furniture,East,1,631.27,712.63,507.30,Online
+ORD-10148,2024-09-03,C012,Office Chair,Furniture,East,4,316.19,1427.76,858.29,Partner
+ORD-10156,2024-09-04,C009,Laptop Pro 14,Electronics,South,2,1281.64,2893.64,1850.08,Partner
+ORD-10158,2024-09-04,C005,Standing Desk,Furniture,West,1,612.68,691.64,425.19,Retail
+ORD-10146,2024-09-07,C011,Coffee Maker,Appliances,East,6,195.07,1321.26,910.26,Online
+ORD-10162,2024-09-07,C010,Laptop Pro 14,Electronics,South,2,1347.80,3043.01,1878.39,Online
+ORD-10159,2024-09-08,C011,Office Chair,Furniture,North,3,330.76,1120.17,824.95,Retail
+ORD-10155,2024-09-10,C002,Blender X2,Appliances,West,2,93.60,211.33,123.83,Retail
+ORD-10154,2024-09-11,C011,Coffee Maker,Appliances,South,1,192.07,216.82,141.86,Partner
+ORD-10149,2024-09-12,C003,Coffee Maker,Appliances,East,3,198.39,671.88,491.19,Retail
+ORD-10152,2024-09-18,C006,Laptop Pro 14,Electronics,West,6,1337.82,9061.43,5635.72,Retail
+ORD-10147,2024-09-21,C005,Laptop Pro 14,Electronics,North,4,1226.26,5537.20,3534.83,Online
+ORD-10161,2024-09-22,C001,Wireless Earbuds,Electronics,North,3,144.42,489.10,293.53,Partner
+ORD-10157,2024-09-23,C010,Coffee Maker,Appliances,West,6,194.14,1314.96,948.96,Partner
+ORD-10150,2024-09-24,C008,Office Chair,Furniture,North,1,314.82,355.39,261.08,Partner
+ORD-10151,2024-09-24,C009,Blender X2,Appliances,West,3,94.13,318.78,205.02,Retail
+ORD-10153,2024-09-27,C002,Blender X2,Appliances,East,6,95.84,649.15,379.11,Partner
+ORD-10168,2024-10-02,C007,Standing Desk,Furniture,West,6,570.82,4022.50,2791.55,Retail
+ORD-10169,2024-10-03,C010,Laptop Pro 14,Electronics,East,2,1231.30,2892.27,1804.78,Partner
+ORD-10164,2024-10-04,C003,Blender X2,Appliances,North,1,97.32,114.30,80.71,Partner
+ORD-10173,2024-10-04,C006,Office Chair,Furniture,West,6,319.32,2250.21,1648.45,Partner
+ORD-10177,2024-10-04,C003,Coffee Maker,Appliances,South,6,188.60,1329.04,951.01,Retail
+ORD-10167,2024-10-08,C012,Coffee Maker,Appliances,North,6,189.49,1335.31,872.34,Online
+ORD-10180,2024-10-09,C006,Blender X2,Appliances,East,3,93.13,328.14,235.99,Partner
+ORD-10165,2024-10-11,C005,Laptop Pro 14,Electronics,South,1,1240.82,1457.32,943.40,Online
+ORD-10176,2024-10-12,C012,Blender X2,Appliances,West,1,104.56,122.80,83.02,Retail
+ORD-10171,2024-10-14,C011,Laptop Pro 14,Electronics,North,6,1357.88,9568.82,6394.02,Online
+ORD-10172,2024-10-14,C007,Standing Desk,Furniture,South,3,622.53,2193.45,1412.14,Partner
+ORD-10174,2024-10-16,C002,Laptop Pro 14,Electronics,North,1,1288.38,1513.18,1057.92,Retail
+ORD-10178,2024-10-18,C005,Office Chair,Furniture,North,5,318.19,1868.54,1212.04,Partner
+ORD-10170,2024-10-19,C007,Coffee Maker,Appliances,East,5,189.69,1113.94,726.95,Partner
+ORD-10166,2024-10-24,C008,Laptop Pro 14,Electronics,West,3,1301.06,4584.21,2738.83,Partner
+ORD-10179,2024-10-25,C010,Coffee Maker,Appliances,North,6,196.47,1384.50,862.26,Online
+ORD-10163,2024-10-26,C005,Coffee Maker,Appliances,North,2,200.06,469.93,313.18,Online
+ORD-10175,2024-10-26,C010,Wireless Earbuds,Electronics,North,5,150.10,881.45,605.73,Retail
+ORD-10184,2024-11-03,C011,Office Chair,Furniture,West,4,328.43,1795.07,1168.10,Retail
+ORD-10194,2024-11-03,C009,Coffee Maker,Appliances,North,5,182.06,1243.83,875.90,Retail
+ORD-10196,2024-11-05,C003,Blender X2,Appliances,North,6,98.93,811.07,568.33,Partner
+ORD-10185,2024-11-07,C006,Coffee Maker,Appliances,North,4,180.17,984.74,678.01,Partner
+ORD-10187,2024-11-07,C003,Office Chair,Furniture,South,3,320.69,1314.57,787.69,Retail
+ORD-10191,2024-11-10,C001,Laptop Pro 14,Electronics,West,3,1247.85,5115.19,3742.37,Retail
+ORD-10183,2024-11-11,C001,Coffee Maker,Appliances,North,2,181.23,495.27,336.22,Partner
+ORD-10193,2024-11-13,C007,Coffee Maker,Appliances,North,3,194.57,797.58,490.87,Online
+ORD-10190,2024-11-15,C010,Laptop Pro 14,Electronics,East,4,1310.44,7162.34,4967.22,Retail
+ORD-10197,2024-11-15,C011,Blender X2,Appliances,East,3,94.85,388.81,229.76,Retail
+ORD-10186,2024-11-16,C001,Coffee Maker,Appliances,East,2,186.62,510.00,344.70,Online
+ORD-10182,2024-11-17,C007,Wireless Earbuds,Electronics,West,4,146.16,798.85,510.63,Partner
+ORD-10198,2024-11-21,C010,Office Chair,Furniture,East,1,323.15,441.55,261.34,Retail
+ORD-10181,2024-11-22,C003,Standing Desk,Furniture,North,6,608.57,4989.30,2918.27,Partner
+ORD-10188,2024-11-24,C003,Standing Desk,Furniture,South,4,601.34,3286.68,2027.28,Partner
+ORD-10195,2024-11-24,C004,Blender X2,Appliances,South,1,94.80,129.53,79.22,Partner
+ORD-10189,2024-11-27,C002,Blender X2,Appliances,East,4,103.30,564.60,331.29,Online
+ORD-10192,2024-11-27,C002,Blender X2,Appliances,East,4,103.09,563.45,348.74,Partner
+ORD-10205,2024-12-03,C009,Office Chair,Furniture,North,6,324.52,2975.59,1845.82,Partner
+ORD-10210,2024-12-11,C004,Standing Desk,Furniture,South,2,574.20,1754.98,1100.95,Online
+ORD-10204,2024-12-13,C011,Standing Desk,Furniture,East,5,566.82,4331.07,2949.21,Retail
+ORD-10208,2024-12-13,C003,Blender X2,Appliances,East,6,101.41,929.85,680.22,Partner
+ORD-10212,2024-12-13,C003,Wireless Earbuds,Electronics,South,6,153.85,1410.68,1000.80,Online
+ORD-10199,2024-12-15,C006,Laptop Pro 14,Electronics,North,3,1233.02,5652.90,4060.37,Online
+ORD-10201,2024-12-15,C006,Coffee Maker,Appliances,South,5,188.45,1439.95,869.93,Online
+ORD-10202,2024-12-15,C012,Laptop Pro 14,Electronics,East,1,1299.71,1986.22,1206.85,Online
+ORD-10209,2024-12-17,C009,Laptop Pro 14,Electronics,West,3,1223.90,5611.09,3531.72,Online
+ORD-10211,2024-12-17,C011,Coffee Maker,Appliances,North,3,197.54,905.64,614.83,Partner
+ORD-10200,2024-12-20,C008,Coffee Maker,Appliances,West,5,190.23,1453.55,1027.21,Online
+ORD-10206,2024-12-20,C002,Wireless Earbuds,Electronics,East,5,151.93,1160.90,843.60,Retail
+ORD-10214,2024-12-20,C004,Office Chair,Furniture,West,5,318.70,2435.19,1788.64,Retail
+ORD-10207,2024-12-21,C003,Blender X2,Appliances,West,5,101.48,775.41,460.25,Partner
+ORD-10203,2024-12-23,C009,Standing Desk,Furniture,West,5,606.89,4637.25,2959.60,Retail
+ORD-10213,2024-12-24,C007,Standing Desk,Furniture,North,3,611.68,2804.31,1733.08,Retail
+ORD-10216,2024-12-25,C003,Standing Desk,Furniture,West,2,620.65,1896.95,1142.24,Retail
+ORD-10215,2024-12-27,C011,Wireless Earbuds,Electronics,East,5,157.66,1204.68,787.70,Retail
+ORD-10225,2025-01-01,C012,Blender X2,Appliances,South,2,96.52,203.17,117.89,Retail
+ORD-10217,2025-01-02,C006,Blender X2,Appliances,West,5,104.16,548.13,380.31,Partner
+ORD-10219,2025-01-03,C006,Wireless Earbuds,Electronics,West,1,147.48,155.22,99.87,Retail
+ORD-10227,2025-01-03,C007,Coffee Maker,Appliances,North,4,178.65,752.10,482.77,Retail
+ORD-10218,2025-01-04,C003,Office Chair,Furniture,North,3,327.00,1032.48,683.64,Retail
+ORD-10229,2025-01-04,C003,Coffee Maker,Appliances,East,1,185.65,195.39,123.91,Partner
+ORD-10230,2025-01-06,C012,Blender X2,Appliances,West,4,100.57,423.39,300.54,Online
+ORD-10223,2025-01-07,C002,Wireless Earbuds,Electronics,West,3,144.31,455.65,273.16,Online
+ORD-10220,2025-01-08,C006,Standing Desk,Furniture,North,2,565.09,1189.49,867.06,Partner
+ORD-10226,2025-01-08,C003,Coffee Maker,Appliances,West,6,192.82,1217.64,808.22,Retail
+ORD-10228,2025-01-09,C006,Blender X2,Appliances,North,1,97.16,102.26,71.30,Partner
+ORD-10233,2025-01-10,C011,Office Chair,Furniture,North,3,320.05,1010.54,715.36,Retail
+ORD-10232,2025-01-11,C009,Office Chair,Furniture,West,4,319.26,1344.06,941.55,Online
+ORD-10234,2025-01-13,C007,Blender X2,Appliances,West,3,104.63,330.36,217.84,Retail
+ORD-10224,2025-01-14,C002,Blender X2,Appliances,West,1,103.00,108.41,71.55,Partner
+ORD-10221,2025-01-21,C003,Office Chair,Furniture,South,1,320.59,337.41,240.49,Partner
+ORD-10231,2025-01-23,C005,Standing Desk,Furniture,North,2,566.21,1191.85,729.31,Online
+ORD-10222,2025-01-27,C008,Wireless Earbuds,Electronics,West,5,140.15,737.53,437.12,Retail
+ORD-10243,2025-02-04,C008,Laptop Pro 14,Electronics,South,5,1281.38,6665.74,4465.16,Retail
+ORD-10240,2025-02-05,C001,Coffee Maker,Appliances,West,2,179.18,372.84,262.69,Retail
+ORD-10249,2025-02-05,C002,Coffee Maker,Appliances,North,3,186.69,582.70,404.81,Retail
+ORD-10245,2025-02-07,C002,Laptop Pro 14,Electronics,South,4,1247.97,5193.55,3605.05,Online
+ORD-10248,2025-02-08,C006,Standing Desk,Furniture,North,5,604.20,3143.05,2058.02,Partner
+ORD-10247,2025-02-10,C006,Wireless Earbuds,Electronics,South,5,144.07,749.45,552.81,Online
+ORD-10235,2025-02-12,C002,Coffee Maker,Appliances,East,6,187.29,1169.14,758.65,Online
+ORD-10238,2025-02-12,C005,Coffee Maker,Appliances,West,6,199.89,1247.79,912.96,Online
+ORD-10241,2025-02-12,C010,Standing Desk,Furniture,North,2,611.87,1273.18,931.73,Retail
+ORD-10252,2025-02-14,C002,Coffee Maker,Appliances,North,5,181.13,942.24,571.32,Retail
+ORD-10242,2025-02-15,C009,Laptop Pro 14,Electronics,South,3,1283.11,4004.84,2739.03,Online
+ORD-10251,2025-02-15,C003,Standing Desk,Furniture,East,5,609.05,3168.28,1929.84,Online
+ORD-10250,2025-02-17,C010,Standing Desk,Furniture,West,1,572.07,595.18,375.39,Online
+ORD-10236,2025-02-18,C002,Office Chair,Furniture,East,1,322.21,335.23,210.29,Retail
+ORD-10237,2025-02-20,C003,Blender X2,Appliances,West,6,98.33,613.82,399.93,Partner
+ORD-10239,2025-02-22,C006,Blender X2,Appliances,West,5,102.58,533.62,367.51,Online
+ORD-10244,2025-02-25,C004,Office Chair,Furniture,West,5,320.53,1667.40,1211.59,Retail
+ORD-10246,2025-02-26,C011,Blender X2,Appliances,East,3,101.49,316.77,211.60,Retail
+ORD-10261,2025-03-05,C006,Office Chair,Furniture,North,2,327.68,765.46,476.73,Online
+ORD-10262,2025-03-05,C005,Laptop Pro 14,Electronics,North,4,1355.77,6334.16,4097.58,Online
+ORD-10255,2025-03-06,C003,Coffee Maker,Appliances,South,6,191.82,1344.27,973.68,Retail
+ORD-10257,2025-03-09,C010,Blender X2,Appliances,South,4,100.40,469.07,274.33,Partner
+ORD-10264,2025-03-10,C002,Standing Desk,Furniture,North,4,599.39,2800.35,2057.33,Online
+ORD-10268,2025-03-12,C002,Coffee Maker,Appliances,East,4,189.10,883.48,620.47,Retail
+ORD-10259,2025-03-15,C003,Laptop Pro 14,Electronics,North,4,1285.85,6007.49,3930.77,Retail
+ORD-10254,2025-03-18,C011,Office Chair,Furniture,South,3,333.52,1168.65,695.29,Partner
+ORD-10258,2025-03-18,C008,Office Chair,Furniture,East,2,341.03,796.65,549.37,Retail
+ORD-10270,2025-03-18,C004,Office Chair,Furniture,South,5,329.36,1923.46,1269.51,Online
+ORD-10265,2025-03-19,C001,Office Chair,Furniture,North,3,328.80,1152.12,830.88,Partner
+ORD-10260,2025-03-20,C012,Wireless Earbuds,Electronics,East,3,153.19,536.78,385.26,Retail
+ORD-10266,2025-03-22,C009,Standing Desk,Furniture,East,1,623.95,728.77,472.93,Retail
+ORD-10253,2025-03-23,C009,Wireless Earbuds,Electronics,East,3,155.19,543.79,337.20,Partner
+ORD-10267,2025-03-24,C006,Office Chair,Furniture,West,1,325.07,379.68,254.86,Online
+ORD-10256,2025-03-27,C001,Coffee Maker,Appliances,North,1,178.69,208.71,142.47,Partner
+ORD-10263,2025-03-27,C004,Office Chair,Furniture,East,2,328.93,768.38,508.94,Retail
+ORD-10269,2025-03-27,C003,Coffee Maker,Appliances,North,1,186.59,217.94,154.12,Retail
+ORD-10271,2025-04-02,C008,Wireless Earbuds,Electronics,East,5,148.23,848.32,574.31,Partner
+ORD-10288,2025-04-02,C011,Blender X2,Appliances,South,2,93.68,214.45,138.56,Partner
+ORD-10272,2025-04-05,C003,Office Chair,Furniture,East,4,348.37,1594.98,1113.76,Retail
+ORD-10278,2025-04-07,C006,Laptop Pro 14,Electronics,West,4,1244.67,5698.60,3934.77,Retail
+ORD-10276,2025-04-08,C010,Blender X2,Appliances,North,4,95.09,435.36,296.33,Partner
+ORD-10274,2025-04-11,C007,Blender X2,Appliances,North,5,96.72,553.53,400.65,Partner
+ORD-10281,2025-04-11,C011,Coffee Maker,Appliances,East,6,193.10,1326.13,939.68,Retail
+ORD-10286,2025-04-15,C012,Blender X2,Appliances,East,4,95.60,437.70,311.85,Retail
+ORD-10279,2025-04-17,C012,Coffee Maker,Appliances,West,6,179.07,1229.78,740.44,Online
+ORD-10280,2025-04-18,C009,Office Chair,Furniture,West,4,321.65,1472.64,894.94,Partner
+ORD-10287,2025-04-18,C003,Blender X2,Appliances,East,1,100.37,114.88,77.42,Online
+ORD-10273,2025-04-19,C012,Office Chair,Furniture,West,5,321.10,1837.66,1305.69,Retail
+ORD-10282,2025-04-20,C004,Standing Desk,Furniture,South,3,603.18,2071.20,1275.82,Retail
+ORD-10275,2025-04-21,C005,Laptop Pro 14,Electronics,West,6,1343.10,9223.87,6495.32,Partner
+ORD-10277,2025-04-25,C011,Standing Desk,Furniture,South,2,565.33,1294.15,946.95,Online
+ORD-10283,2025-04-25,C012,Office Chair,Furniture,South,6,328.57,2256.49,1481.99,Partner
+ORD-10284,2025-04-26,C005,Blender X2,Appliances,East,1,99.87,114.31,76.23,Retail
+ORD-10285,2025-04-27,C005,Office Chair,Furniture,South,1,320.62,366.98,254.78,Retail
+ORD-10293,2025-05-02,C010,Laptop Pro 14,Electronics,East,5,1237.79,7524.77,5547.86,Retail
+ORD-10300,2025-05-04,C003,Standing Desk,Furniture,East,4,612.37,2978.18,2167.21,Partner
+ORD-10305,2025-05-07,C003,Coffee Maker,Appliances,South,3,197.04,718.71,467.66,Partner
+ORD-10306,2025-05-07,C002,Blender X2,Appliances,West,5,98.35,597.89,352.10,Online
+ORD-10299,2025-05-10,C005,Coffee Maker,Appliances,North,6,185.81,1355.49,837.43,Partner
+ORD-10295,2025-05-11,C011,Wireless Earbuds,Electronics,West,3,152.91,557.74,324.75,Retail
+ORD-10298,2025-05-11,C005,Wireless Earbuds,Electronics,North,4,144.27,701.64,491.57,Retail
+ORD-10292,2025-05-14,C007,Wireless Earbuds,Electronics,North,4,143.39,697.36,488.04,Retail
+ORD-10294,2025-05-15,C003,Blender X2,Appliances,West,5,98.62,599.53,366.22,Online
+ORD-10289,2025-05-16,C001,Laptop Pro 14,Electronics,South,5,1373.50,8349.78,5053.88,Partner
+ORD-10290,2025-05-16,C005,Standing Desk,Furniture,South,3,583.58,2128.62,1254.75,Online
+ORD-10302,2025-05-16,C012,Wireless Earbuds,Electronics,West,5,146.74,892.06,617.58,Retail
+ORD-10297,2025-05-17,C007,Office Chair,Furniture,North,6,313.03,2283.57,1683.15,Retail
+ORD-10304,2025-05-17,C002,Standing Desk,Furniture,East,5,571.13,3472.01,2474.17,Partner
+ORD-10291,2025-05-21,C009,Coffee Maker,Appliances,South,6,194.06,1415.68,1033.26,Online
+ORD-10301,2025-05-25,C011,Office Chair,Furniture,North,3,323.77,1180.96,726.69,Online
+ORD-10303,2025-05-25,C004,Coffee Maker,Appliances,South,6,194.78,1420.93,1022.65,Online
+ORD-10296,2025-05-26,C003,Office Chair,Furniture,South,5,343.06,2085.53,1508.94,Retail
+ORD-10310,2025-06-02,C003,Office Chair,Furniture,West,2,339.49,817.49,602.11,Partner
+ORD-10317,2025-06-02,C007,Wireless Earbuds,Electronics,North,4,144.25,694.71,427.08,Online
+ORD-10318,2025-06-05,C004,Coffee Maker,Appliances,East,6,190.73,1377.83,926.45,Partner
+ORD-10316,2025-06-08,C002,Wireless Earbuds,Electronics,North,5,140.66,846.77,572.12,Partner
+ORD-10320,2025-06-10,C009,Office Chair,Furniture,North,5,343.99,2070.82,1503.11,Partner
+ORD-10322,2025-06-11,C007,Blender X2,Appliances,West,2,96.62,232.66,141.79,Partner
+ORD-10309,2025-06-14,C009,Office Chair,Furniture,North,1,346.16,416.78,246.33,Retail
+ORD-10311,2025-06-14,C008,Office Chair,Furniture,West,4,324.09,1560.82,1075.77,Partner
+ORD-10323,2025-06-16,C005,Wireless Earbuds,Electronics,South,6,142.64,1030.43,673.99,Online
+ORD-10307,2025-06-17,C010,Standing Desk,Furniture,West,1,603.23,726.29,499.43,Retail
+ORD-10312,2025-06-18,C002,Wireless Earbuds,Electronics,East,2,157.81,380.01,244.30,Online
+ORD-10314,2025-06-18,C004,Standing Desk,Furniture,South,4,587.94,2831.52,1767.16,Partner
+ORD-10324,2025-06-18,C009,Standing Desk,Furniture,West,5,572.70,3447.65,2133.60,Online
+ORD-10321,2025-06-22,C001,Standing Desk,Furniture,West,3,630.74,2278.23,1566.09,Partner
+ORD-10308,2025-06-24,C005,Laptop Pro 14,Electronics,West,1,1337.32,1610.13,1082.86,Online
+ORD-10313,2025-06-24,C001,Wireless Earbuds,Electronics,North,3,148.34,535.80,372.41,Retail
+ORD-10315,2025-06-25,C011,Laptop Pro 14,Electronics,North,4,1316.91,6342.24,4628.55,Online
+ORD-10319,2025-06-27,C005,Office Chair,Furniture,South,2,348.18,838.42,556.21,Retail
+ORD-10014,2024-01-05,C004,Office Chair,Furniture,South,6,331.42,1829.44,1137.98,Partner
+ORD-10003,2024-01-17,C009,Coffee Maker,Appliances,North,2,193.90,356.78,246.97,Retail
